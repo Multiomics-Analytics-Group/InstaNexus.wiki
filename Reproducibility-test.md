@@ -1,4 +1,4 @@
-# Testing reproducibility of the InstaNexus!
+# Testing InstaNexus reproducibility
 
 ## First check: check conda environment
 Running script_dbg.py and script_greedy.py scripts that use all the packages required in the folder src
