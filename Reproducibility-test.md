@@ -12,9 +12,9 @@ Note: at the moment some problems appear in the terminal probably related to the
 ## Second check: script_dbg.py and script_greedy.py scripts
 Consider a specific combination of values for a specific dataset (it is already specified in the script)
 
-1. Do we obtain the same statistical results? check inside folder output the folder "statistic" - json file scaffold (dbg and greedy)
-2. Do we obtain the same number of outputs? check inside folder output the folder "scaffold": example cluster fasta
-3. Check few scaffolds and see if the sequence is the same
+1. Do we obtain the same statistical results? check inside folder output the folder "statistic" - json file scaffold (dbg and greedy) ✅
+2. Do we obtain the same number of outputs? check inside folder output the folder "scaffold": example cluster fasta ✅
+3. Check few scaffolds and see if the sequence is the same ✅
  
 ## Third check: check grid search optimization
 Considering specific samples and combinations release same results
