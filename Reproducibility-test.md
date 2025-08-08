@@ -17,17 +17,17 @@ Consider a specific combination of values for a specific dataset (it is already 
 
 1. Do we obtain the same statistical results? check inside folder output the folder "statistic" - json file scaffold
    - dbg ✅
-   - greedy❌ 
+   - greedy ✅ 
 2. Do we obtain the same number of outputs? check inside folder output the folder "scaffold": example cluster fasta
    - dbg ✅
-   - greedy❌
+   - greedy ✅
 3. Check few scaffolds and see if the sequence is the same
    - dbg ✅
-   - greedy❌ 
+   - greedy ✅ 
  
 ## Third check: check grid search optimization
 Considering specific samples and combinations, check the tables if release same results
 
-1. gridseach.py on greedy ?
-2. gridsearch.py on DBG ?
+1. gridseach.py on greedy ? ❌ 
+2. gridsearch.py on DBG ? ❌ 
 
